@@ -9,7 +9,7 @@ export default function CheckoutPage() {
   const [selectedPayment, setSelectedPayment] = useState("pix")
 
   const handleComprar = () => {
-    window.location.href = "https://checkout.pagmentoseguros.shop/VCCL1O8SCLH9"
+    window.location.href = "https://seguro.pagarseguros.shop/api/public/shopify?product=2218282553154&store=22182"
   }
 
   return (
